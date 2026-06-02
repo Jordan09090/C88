@@ -216,7 +216,7 @@ body {
 <body>
 
 <section class="booking-section">
-    <h2>Book Our Boardroom - Select Duration</h2>
+    <h2>Book Our Boardroom - (Virtual/Public Access)</h2>
     <p class="location">598 Albany Highway, Victoria Park, Perth WA</p>
 
     <div class="booking-form">
@@ -241,6 +241,38 @@ body {
         <button onclick="
             var d=document.getElementById('duration').value;
             window.open('https://calcom.offios.space/conference-room/'+d,'_blank');
+        ">
+            Book Now
+        </button>
+    </div>
+</section>
+
+<section class="booking-section">
+    <h2>Book Our Boardroom (Physical Office License Access)</h2>
+    <p class="location">598 Albany Highway, Victoria Park, Perth WA</p>
+
+    <div class="booking-form">
+        <label>Choose Booking Duration:</label>
+
+        <!-- ✅ YOUR EXACT FORMAT -->
+        <select id="duration">
+            <option value="1">1 Hour Booking</option>
+            <option value="2">2 Hour Booking</option>
+            <option value="3">3 Hour Booking</option>
+            <option value="4">4 Hour Booking</option>
+            <option value="5">5 Hour Booking</option>
+            <option value="6">6 Hour Booking</option>
+            <option value="7">7 Hour Booking</option>
+            <option value="8">8 Hour Booking</option>
+            <option value="9">9 Hour Booking</option>
+            <option value="10">10 Hour Booking</option>
+        </select>
+
+        <br>
+
+        <button onclick="
+            var d=document.getElementById('duration').value;
+            window.open('https://calcom.offios.space/1resident/'+d,'_blank');;
         ">
             Book Now
         </button>
