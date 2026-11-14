@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
+
 body {
     margin: 0;
     font-family: 'Inter', Arial, sans-serif;
@@ -14,10 +16,10 @@ body {
 }
 
 /* ===== BOOKING SECTION ===== */
+
 .booking-section {
     padding: 60px 20px;
     background: #ffffff;
-    background-image: none;
     text-align: center;
     margin: 40px auto;
     max-width: 800px;
@@ -82,11 +84,128 @@ body {
     transform: translateY(-1px);
 }
 
+/* ===== SECONDARY IMMEDIATE BOOKING ===== */
+
+.immediate-booking-secondary {
+    max-width: 520px;
+    margin: 32px auto 0;
+    padding: 18px;
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.immediate-booking-secondary p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #5c6b75;
+    margin: 0 0 12px;
+}
+
+.immediate-booking-secondary p strong {
+    color: #1d2a34;
+    font-size: 1rem;
+}
+
+.immediate-button-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #1d2a34;
+    color: #ffffff;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.immediate-button-secondary:hover {
+    background: #344653;
+}
+
+.immediate-credit-secondary {
+    display: block;
+    margin-top: 9px;
+    font-size: 0.8rem;
+    color: #7b858c;
+}
+
+/* ===== HOW IT WORKS ACCORDION ===== */
+
+.booking-info {
+    max-width: 520px;
+    margin: 16px auto 0;
+    text-align: left;
+}
+
+.booking-info details {
+    background: #ffffff;
+    border: 1px solid #e5e7e9;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.booking-info summary {
+    padding: 13px 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1d2a34;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.booking-info summary::-webkit-details-marker {
+    display: none;
+}
+
+.booking-info summary::after {
+    content: "+";
+    font-size: 1.3rem;
+    color: #b49c15;
+    font-weight: 500;
+}
+
+.booking-info details[open] summary::after {
+    content: "−";
+}
+
+.booking-info summary:hover {
+    background: #fafafa;
+}
+
+.booking-info-content {
+    padding: 0 16px 16px;
+    color: #5c6b75;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.booking-info-content p {
+    margin: 8px 0;
+}
+
+.booking-info-content ul {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.booking-info-content li {
+    margin-bottom: 7px;
+}
+
+.booking-info-content strong {
+    color: #1d2a34;
+}
+
 /* ===== PROMO SECTION ===== */
+
 .promo-section {
     padding: 80px 20px;
     background: #ffffff;
-    background-image: none;
 }
 
 .promo-wrapper {
@@ -164,7 +283,10 @@ body {
     font-weight: 600;
 }
 
+/* ===== MOBILE RESPONSIVENESS ===== */
+
 @media (max-width: 768px) {
+
     .promo-wrapper {
         flex-direction: column;
         gap: 18px;
@@ -202,18 +324,33 @@ body {
     .promo-features li:before {
         left: -20px;
     }
+
+    .immediate-booking-secondary {
+        margin: 25px auto 0;
+        padding: 16px;
+    }
+
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- ================================== -->
 <!-- VIRTUAL / PUBLIC BOOKINGS -->
+<!-- ================================== -->
+
 <section class="booking-section">
+
     <h2>Virtual/Public Bookings</h2>
-    <p class="location">598 Albany Highway, Victoria Park, Perth WA</p>
+
+    <p class="location">
+        598 Albany Highway, Victoria Park, Perth WA
+    </p>
 
     <div class="booking-form">
+
         <label>Choose Booking Duration:</label>
 
         <select id="duration-public">
@@ -237,15 +374,29 @@ body {
         ">
             Book Now
         </button>
+
     </div>
+
 </section>
 
+
+<!-- ================================== -->
 <!-- PHYSICAL OFFICE LICENSEES BOOKINGS -->
+<!-- ================================== -->
+
 <section class="booking-section">
+
     <h2>Physical Office Licensees Bookings</h2>
-    <p class="location">598 Albany Highway, Victoria Park, Perth WA</p>
+
+    <p class="location">
+        598 Albany Highway, Victoria Park, Perth WA
+    </p>
+
+
+    <!-- STANDARD BOOKING - PRIMARY OPTION -->
 
     <div class="booking-form">
+
         <label>Choose Booking Duration:</label>
 
         <select id="duration-resident">
@@ -269,38 +420,164 @@ body {
         ">
             Book Now
         </button>
+
     </div>
+
+
+    <!-- IMMEDIATE BOOKING - SECONDARY OPTION -->
+
+    <div class="immediate-booking-secondary">
+
+        <p>
+            <strong>Need the boardroom immediately?</strong><br>
+            You can also secure the boardroom for the remainder
+            of the current half-hour period.
+        </p>
+
+        <a
+            class="immediate-button-secondary"
+            href="https://n8n.offios.space/form/617bf8c8-84ca-40d9-a1d0-e0d9b5f574dd"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Book Immediately
+        </a>
+
+        <span class="immediate-credit-secondary">
+            0.5 credits per immediate booking
+        </span>
+
+
+        <!-- HOW IMMEDIATE BOOKINGS WORK -->
+
+        <div class="booking-info">
+
+            <details>
+
+                <summary>
+                    How do immediate bookings work?
+                </summary>
+
+                <div class="booking-info-content">
+
+                    <p>
+                        Immediate bookings are designed for
+                        physical office licensees who need to
+                        use the boardroom straight away.
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            <strong>Step 1:</strong>
+                            Click "Book Immediately" to secure
+                            the room.
+                        </li>
+
+                        <li>
+                            <strong>Step 2:</strong>
+                            Your booking runs from the current
+                            time until the next half-hour boundary.
+                        </li>
+
+                        <li>
+                            <strong>Step 3:</strong>
+                            Only 0.5 credits are deducted.
+                        </li>
+
+                        <li>
+                            <strong>Step 4:</strong>
+                            If you need the room for longer,
+                            return to the standard booking system
+                            above and book additional time,
+                            starting from the next half-hour.
+                        </li>
+
+                    </ul>
+
+                    <p>
+                        <strong>Example:</strong>
+                        If you arrive at 12:11 pm, you can book
+                        immediately until 12:30 pm for 0.5 credits.
+                        You can then make a standard booking
+                        starting at 12:30 pm.
+                    </p>
+
+                    <p>
+                        Your door access code will be displayed
+                        after submitting the immediate booking
+                        and sent to your email.
+                    </p>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
 </section>
 
+
+<!-- ================================== -->
+<!-- BOARDROOM PROMOTION -->
+<!-- ================================== -->
+
 <section class="promo-section">
+
     <div class="promo-wrapper">
+
         <div class="promo-image">
-            <img src="https://jordan09090.github.io/C88/Boardroom-800x600-1.png">
+
+            <img
+                src="https://jordan09090.github.io/C88/Boardroom-800x600-1.png"
+                alt="Premium Perth boardroom facilities"
+            >
+
         </div>
 
         <div class="promo-content">
+
             <h2>Premium Boardroom Facilities in Perth</h2>
+
             <p>
-                High-speed internet, ergonomic seating, and modern presentation tools for professional meetings.
+                High-speed internet, ergonomic seating,
+                and modern presentation tools for professional meetings.
             </p>
 
             <ul class="promo-features">
+
                 <li>Modern AV equipment</li>
                 <li>High-speed Wi-Fi</li>
                 <li>Comfortable seating for 6+ people</li>
                 <li>Kitchen access</li>
                 <li>24/7 secure access</li>
+
             </ul>
 
-            <a class="promo-button" href="https://offios.space/services/" target="_blank">
+            <a
+                class="promo-button"
+                href="https://offios.space/services/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
                 Learn More
             </a>
+
         </div>
+
     </div>
+
 </section>
 
+
+<!-- ================================== -->
 <!-- SEO FAQ -->
+<!-- ================================== -->
+
 <script type="application/ld+json">
+
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -331,17 +608,44 @@ body {
     }
   ]
 }
+
 </script>
 
+
+<!-- ================================== -->
+<!-- IFRAME HEIGHT ADJUSTMENT -->
+<!-- ================================== -->
+
 <script>
+
 function sendHeight() {
-    const height = document.body.scrollHeight || document.documentElement.scrollHeight;
+
+    const height = document.body.scrollHeight ||
+                   document.documentElement.scrollHeight;
+
     const buffered = Math.ceil(height * 1.1);
-    parent.postMessage({ iframeHeight: buffered }, "*");
+
+    parent.postMessage({
+        iframeHeight: buffered
+    }, "*");
+
 }
 
 window.addEventListener("load", sendHeight);
+
 window.addEventListener("resize", sendHeight);
+
+// Automatically update iframe height when
+// the immediate booking explanation expands.
+
+document.addEventListener("toggle", function(event) {
+
+    if (event.target.tagName === "DETAILS") {
+        setTimeout(sendHeight, 50);
+    }
+
+}, true);
+
 </script>
 
 </body>
